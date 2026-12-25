@@ -1,0 +1,55 @@
+{
+ "PO-7741": {
+  "supplier": "Ningde Cells",
+  "part": "battery",
+  "plant": "Wroclaw",
+  "boxes": 8,
+  "units_per_box": 24,
+  "unit_price": 310,
+  "counted": 6,
+  "title": "Crushed and short",
+  "story": "Eight boxes of batteries ordered. Six are on the dock and some look bad.",
+  "photos": [
+   "PO-7741_1.jpg",
+   "PO-7741_2.jpg",
+   "PO-7741_3.jpg",
+   "PO-7741_4.jpg",
+   "PO-7741_5.jpg",
+   "PO-7741_6.jpg"
+  ]
+ },
+ "PO-7802": {
+  "supplier": "Stuttgart Drives",
+  "part": "motor",
+  "plant": "Pune",
+  "boxes": 3,
+  "units_per_box": 12,
+  "unit_price": 180,
+  "counted": 3,
+  "title": "A clean delivery",
+  "story": "Three boxes of motors ordered, three delivered. Nothing to claim, and it should say so.",
+  "photos": [
+   "PO-7802_1.jpg",
+   "PO-7802_2.jpg",
+   "PO-7802_3.jpg"
+  ]
+ },
+ "PO-7815": {
+  "supplier": "Penang Boards",
+  "part": "controller",
+  "plant": "Pune",
+  "boxes": 5,
+  "units_per_box": 40,
+  "unit_price": 65,
+  "counted": 5,
+  "title": "The tricky one",
+  "story": "A stain, a blurred photo, one box photographed twice and one box from another order. It should not claim anything yet.",
+  "photos": [
+   "PO-7815_1.jpg",
+   "PO-7815_2.jpg",
+   "PO-7815_3.jpg",
+   "PO-7815_4.jpg",
+   "PO-7815_5.jpg"
+  ]
+ }
+}

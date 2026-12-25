@@ -1,0 +1,19 @@
+[theme]
+base = "light"
+primaryColor = "#7a4f28"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3efe9"
+textColor = "#1b1713"
+borderColor = "#d6cbbd"
+baseRadius = "3px"
+font = "'Archivo':https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&display=swap, sans-serif"
+headingFont = "'Archivo Narrow':https://fonts.googleapis.com/css2?family=Archivo+Narrow:wght@600;700&display=swap, sans-serif"
+
+[browser]
+gatherUsageStats = false
+
+[runner]
+magicEnabled = false
+
+[server]
+maxUploadSize = 25

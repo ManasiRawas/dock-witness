@@ -1,0 +1,8 @@
+streamlit>=1.50
+plotly>=6
+pandas>=2.2
+numpy>=2
+onnxruntime>=1.20
+opencv-python-headless>=4.10
+zxing-cpp>=2.3
+rapidocr-onnxruntime>=1.2.3

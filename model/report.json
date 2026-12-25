@@ -1,0 +1,46 @@
+{
+ "photos": 300,
+ "parcels": 198,
+ "auc": 0.9659,
+ "auc_by_seed": [
+  0.9601500000000001,
+  0.9653,
+  0.9621,
+  0.9623,
+  0.9642499999999999
+ ],
+ "plain_accuracy": 0.9,
+ "plain_missed": 18,
+ "sure_share": 0.7333333333333333,
+ "sure_accuracy": 0.9681818181818181,
+ "sent_to_person": 80,
+ "missed_damage": 4,
+ "false_alarm": 3,
+ "damaged": 100,
+ "by_type": {
+  "crushed_corner": {
+   "photos": 24,
+   "flagged": 19,
+   "asked": 5,
+   "missed": 0
+  },
+  "dent": {
+   "photos": 26,
+   "flagged": 22,
+   "asked": 4,
+   "missed": 0
+  },
+  "tear": {
+   "photos": 26,
+   "flagged": 20,
+   "asked": 6,
+   "missed": 0
+  },
+  "wet_stain": {
+   "photos": 24,
+   "flagged": 4,
+   "asked": 16,
+   "missed": 4
+  }
+ }
+}

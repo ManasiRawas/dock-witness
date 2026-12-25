@@ -1,0 +1,86 @@
+{
+ "PO-7741_1.jpg": {
+  "original": "valid/images/52_2_3_jpg.rf.be4ab17a89e99c75e37d8a6af3f1f534.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7741_2.jpg": {
+  "original": "valid/images/new_75_cropped_jpg.rf.468178aae3357a315ddfdf13548a7ec9.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7741_3.jpg": {
+  "original": "valid/images/08_1_3_jpg.rf.121bd8246f53f36de0290a8f69cb3416.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7741_4.jpg": {
+  "original": "valid/images/new_186_cropped_jpg.rf.ec864f990039d01e997f959c69e7863e.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7741_5.jpg": {
+  "original": "train/images/51_3_6_jpg.rf.128e9d88e6eae931f7d4cd7c54f3dc91.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7741_6.jpg": {
+  "original": "train/images/360_F_333884700_LXcmVMFWJFzXskQIGIxfgxLPtHFWPf1a_jpg.rf.72fc815f4764aeabc61daad7a0ff9c53.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7802_1.jpg": {
+  "original": "valid/images/34_2_2_jpg.rf.4721170910b23b8fe11ee903767d1436.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7802_2.jpg": {
+  "original": "train/images/43_2_6_jpg.rf.2e3420992f2578587d2ae156c069d39a.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7802_3.jpg": {
+  "original": "valid/images/45_1_3_jpg.rf.08e13257890bf8c9005f7ed579cfeaaf.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7815_1.jpg": {
+  "original": "valid/images/01_2_6_jpg.rf.04f107bb449483a0d9095b66b16d1932.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7815_2.jpg": {
+  "original": "test/images/05_2_5_jpg.rf.060af7b4a82fd7ab5dc70bce30bee40e.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ },
+ "PO-7815_3.jpg": {
+  "original": "test/images/05_2_5_jpg.rf.060af7b4a82fd7ab5dc70bce30bee40e.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added, cropped"
+ },
+ "PO-7815_4.jpg": {
+  "original": "train/images/43_2_4_jpg.rf.a556f2f0d7b0321852c2a2312432191c.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added, blurred"
+ },
+ "PO-7815_5.jpg": {
+  "original": "train/images/46_1_2_jpg.rf.547c582bc1fef552eba31c719d41be3e.jpg",
+  "source": "https://universe.roboflow.com/damages-intact-box-dataset/new-box-dataset/dataset/1",
+  "license": "CC BY 4.0",
+  "changes": "resized, printed label added"
+ }
+}
